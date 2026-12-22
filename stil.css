@@ -1,0 +1,35 @@
+:root{--tinte:#16202a;--grau:#5b6672;--flaeche:#f6f4ef;--akzent:#1f5f5b;--linie:#dcd8cf}
+*{box-sizing:border-box}
+html{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--tinte);background:var(--flaeche);line-height:1.6;font-size:1.0625rem}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+header,main,footer{width:100%;max-width:44rem;margin:0 auto;padding:1.5rem}
+header a.marke{font-weight:700;font-size:1.5rem;letter-spacing:.02em;color:var(--tinte);text-decoration:none}
+main{flex:1}
+h1{font-size:2.1rem;line-height:1.2;margin:1.5rem 0 1rem}
+h2{font-size:1.25rem;margin:2rem 0 .5rem}
+p,ul{margin:.5rem 0 1rem}
+a{color:var(--akzent)}
+a:focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+.hinweis{color:var(--grau)}
+.karte{background:#fff;border:1px solid var(--linie);border-radius:.75rem;padding:1.25rem 1.5rem;margin:1.5rem 0}
+footer{border-top:1px solid var(--linie);color:var(--grau);font-size:.95rem}
+footer nav a{margin-right:1.25rem}
+address{font-style:normal}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem 1.5rem}
+header nav a{margin-left:1.25rem;color:var(--tinte);text-decoration:none;font-size:.98rem}
+header nav a:first-child{margin-left:0}
+header nav a:hover{text-decoration:underline}
+.start header,.start main,.start footer{max-width:60rem}
+.hero{padding:3rem 0 2rem}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);max-width:20ch;margin-top:0}
+.hero p{font-size:1.2rem;max-width:38rem;color:var(--grau)}
+.knopf{display:inline-block;margin-top:1rem;background:var(--akzent);color:#fff;padding:.75rem 1.4rem;border-radius:.6rem;text-decoration:none;font-weight:600}
+.knopf:hover{background:#174946}
+.drei{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;margin:1rem 0 2rem}
+.drei .karte{margin:0}
+.drei h2{margin-top:0}
+.karte ul{padding-left:1.1rem}
+.karte li{margin:.35rem 0}
+.band{border-top:1px solid var(--linie);padding:2rem 0 1rem}
+.band h2{font-size:1.6rem;margin-top:0;max-width:24ch}
+.band p{max-width:40rem}
